@@ -8,6 +8,7 @@ The riders discuss using the bus to commute to work and attend sporting events. 
 **Transportation options in King County**
 
 _Regular fixed route buses_
+
 Lift or ramp equipped.
 2 securement areas (forward facing).
 4-point securement.
@@ -18,7 +19,8 @@ Pay with a pass or cash.
 Weight and size limitations: 30 inches wide, 52 inches long, and under 600 pounds.
 Visit http://metro.kingcounty.gov/tops/bus/how-to-ride/.
 
-_Metro’s Dial-A-Ride Transit (DART)_ 
+_Metro’s Dial-A-Ride Transit (DART)_
+ 
 Available to everyone.
 Supplements the Metro bus routes in some areas.
 Allows you to arrange for transit service closer to a location.
@@ -31,6 +33,7 @@ NOT door to door.
 Visit http://metro.kingcounty.gov/tops/bus/dart/dartinfo.html.
 
 _Bus Rapid Transit—(Metro Rapid Ride, Community Transit “Swift”)_
+
 A new, growing network of fast bus routes designed for heavily used transit corridors.
 More like a train.
 Available to everyone.
@@ -45,6 +48,7 @@ B line will have “passive restraint” (rear facing, securement by driver opti
 Visit http://metro.kingcounty.gov/travel-options/bus/rapidride/.
 
 _Metro Access (ADA Paratransit system)_
+
 For those whose disability prevents use of a regular bus some or all of the time.
 Runs the same hours and same areas as the Metro buses.
 Eligibility:
@@ -62,6 +66,7 @@ NOT able to change route.
 Visit http://metro.kingcounty.gov/tops/accessible/paratransit.html.
 
 _Taxi (wheelchair accessible)_
+
 Height limit: 56 inches.
 Started as a pilot project by King County to provide cabs with wheelchair accessibility.  Now is permanent and growing.
 Top 10% of applicants selected for the lottery (free license for city/county after 5 years).
@@ -75,6 +80,7 @@ Green Cab 206-575-4040
 STITA (airport only) 206-246-9980
 
 _South Lake Union Streetcar_
+
 Connects downtown Seattle to South Lake Union.
 Call 206-553-3000 or visit http://www.seattlestreetcar.org/.
 Link Light Rail
