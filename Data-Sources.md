@@ -8,3 +8,6 @@ Includes an accessible option for route planning (meaning the bus stops are acce
 
 **Accessibility map (Downtown Seattle)**
 http://metro.kingcounty.gov/maps/seattle/accessibility.html
+
+**Google Elevation API**
+https://developers.google.com/maps/documentation/elevation/
