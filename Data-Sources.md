@@ -13,7 +13,7 @@ http://metro.kingcounty.gov/maps/seattle/accessibility.html
 https://developers.google.com/maps/documentation/elevation/
 
 **Google Directions API**
-https://developers.google.com/maps/documentation/javascript/directions
+http://www.w3schools.com/googleapi/google_maps_overlays.asp
 
 **How to overlay icons/markers/lines/etc on Google Maps**
 http://www.w3schools.com/googleapi/google_maps_overlays.asp
