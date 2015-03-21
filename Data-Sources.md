@@ -14,3 +14,7 @@ https://developers.google.com/maps/documentation/elevation/
 
 **Google Directions API**
 https://developers.google.com/maps/documentation/javascript/directions
+
+**Google Maps API - What do I use?** 
+Good list for figuring out which part of the Google Maps API you need to do a specific task
+https://developers.google.com/maps/documentation/api-picker 
