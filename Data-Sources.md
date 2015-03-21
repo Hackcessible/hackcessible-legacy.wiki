@@ -15,11 +15,14 @@ https://developers.google.com/maps/documentation/elevation/
 **Google Directions API**
 http://www.w3schools.com/googleapi/google_maps_overlays.asp
 
-**SDOT Data**
-Sidewalks data set: information about curbs from sidewalk segments 
-https://data.seattle.gov/Transportation/SDOT-Sidewalks/pxgh-b4sz 
+**SDOT Data**  
+Sidewalks data set: information about curbs from sidewalk segments   
+https://data.seattle.gov/Transportation/SDOT-Sidewalks/pxgh-b4sz   
 
-**How to overlay icons/markers/lines/etc on Google Maps**
+Stairs data: information about stairways   
+https://communities.socrata.com/Community-Resources/Stairways-SDOT/tk9y-ue2z
+
+**How to overlay icons/markers/lines/etc on Google Maps**  
 http://www.w3schools.com/googleapi/google_maps_overlays.asp
 
 **Google Maps API - What do I use?** 
