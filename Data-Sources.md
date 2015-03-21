@@ -5,3 +5,6 @@ A crowd-sourced accessibility information tagging resource
 
 **King County Trip planner**: http://tripplanner.kingcounty.gov/#
 Includes an accessible option for route planning (meaning the bus stops are accessible) 
+
+**Accessibility map (Downtown Seattle)**
+http://metro.kingcounty.gov/maps/seattle/accessibility.html
