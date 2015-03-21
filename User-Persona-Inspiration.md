@@ -121,7 +121,8 @@ Contact your church, medical center, senior center or cultural center to find ou
 - unknown elevation on the route;
 - construction / closed sidewalks;
 - elevators (in buildings) - working / out of service;
-- high commuter times.
+- high commuter times,
+- accessible bus stops? (are all bus stops accessible?).
 
 **Wheelchair types:**
 _Assistive Devices for Ambulation_ – items to help you when walking – cane, crutches, and walkers
