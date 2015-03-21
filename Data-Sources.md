@@ -11,3 +11,6 @@ http://metro.kingcounty.gov/maps/seattle/accessibility.html
 
 **Google Elevation API**
 https://developers.google.com/maps/documentation/elevation/
+
+**Google Directions API**
+https://developers.google.com/maps/documentation/javascript/directions
