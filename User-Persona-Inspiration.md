@@ -97,7 +97,9 @@ Eligibility:
 No application required. Sign up on the phone, 206-727-6262.
 Available in Federal Way, Renton, Seatac/Tukwila, Burien/Highline, Des Moines/Normandy Park, Shoreline/Lake Forest Park, SnoqualmieValley, East Central Seattle, Northeast Seattle, Northwest Seattle, Southwest Seattle, Southeast Seattle, West Central Seattle.
 Visit http://www.seniorservices.org/transportation/Home.aspx. 
-Senior Volunteer Transportation
+
+_Senior Volunteer Transportation_
+
 For medical appointments only.
 Free.  Donations accepted.
 You must be able to get in and out of a car independently.
