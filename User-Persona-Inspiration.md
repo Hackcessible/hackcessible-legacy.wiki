@@ -1,5 +1,6 @@
 _"There are times when the train is **so crowded I can't get on**. There are times where it’s very difficult for me to find the right spot to get on the train."_
 
+_Peter, his wife, Erika, a last-minute welcome addition, and I drive to the place and score a great parking spot. “Piece of cake,” I think. Then I balk at the wide, steep ramp going down to businesses below. Peter descends to do reconnaissance. No luck. I ask a passerby. No idea. Peter descends again and returns with bad news. **“There’s no way around steps.”_ **
 Moreover, having the ability to choose to travel to more potential destinations generally signals greater mobility—and the reverse results in lower mobility. (http://www.ncbi.nlm.nih.gov/books/NBK11420/)
 
 Two passengers, one who uses a wheelchair, and the other, who has impaired vision and uses a guide dog, share their stories of how the San Diego Metropolitan Transit System is convenient for them to use to get around town. 
