@@ -15,6 +15,9 @@ https://developers.google.com/maps/documentation/elevation/
 **Google Directions API**
 https://developers.google.com/maps/documentation/javascript/directions
 
+**How to overlay icons/markers/lines/etc on Google Maps**
+http://www.w3schools.com/googleapi/google_maps_overlays.asp
+
 **Google Maps API - What do I use?** 
 Good list for figuring out which part of the Google Maps API you need to do a specific task
 https://developers.google.com/maps/documentation/api-picker 
