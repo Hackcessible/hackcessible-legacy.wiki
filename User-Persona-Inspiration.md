@@ -105,6 +105,7 @@ Volunteer drivers, using their own vehicles.
 Call 206-282-5815 or visit http://www.seniorservices.org/transportation/Home.asp
 
 _Hopelink_
+
 Transportation broker for individuals who have DSHS/Medicaid/MAID/Medical Coupon insurance.
 Only for qualifying medical appointments paid for by DSHS.
 Transportation method varies by circumstances—it may be gas vouchers or bus passes.
