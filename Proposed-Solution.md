@@ -1,5 +1,8 @@
 Bullet points that address the problem statement and make a cool-sounding pitch
 
+* Web app that integrates into OneBusAway similar to how StopInfo does (it just points to an external server) and enables trip planning to and from bus stops for those with impaired mobility.
+
+Elements:  
 * Collect mapped data about accessibility near bus stops
   * Inclines
   * Ramps
