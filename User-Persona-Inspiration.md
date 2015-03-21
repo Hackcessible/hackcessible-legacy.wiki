@@ -6,6 +6,7 @@ Two passengers, one who uses a wheelchair, and the other, who has impaired visio
 The riders discuss using the bus to commute to work and attend sporting events. They cite helpful features such as the wheelchair ramps, Compass card smart card, the height and location of the ticket stations and the universal accessibility of all the buses.(http://www.metro-magazine.com/accessibility/news/290909/disabled-riders-find-san-diego-fixed-route-easy-to-use)
 
 **Transportation options in King County**
+
 _Regular fixed route buses_
 Lift or ramp equipped.
 2 securement areas (forward facing).
