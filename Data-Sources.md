@@ -9,6 +9,12 @@ Includes an accessible option for route planning (meaning the bus stops are acce
 **Accessibility map (Downtown Seattle)**
 http://metro.kingcounty.gov/maps/seattle/accessibility.html
 
+**ADA guidelines** (P 402.2)
+http://www.ada.gov/regs2010/2010ADAStandards/2010ADAstandards.htm#c4-- 
+
+**High hills in Seattle**
+http://www.seattle.gov/transportation/steepest.htm
+
 **Google Elevation API**
 https://developers.google.com/maps/documentation/elevation/
 
